@@ -20,6 +20,11 @@ Aplicație desktop planificată pentru numărarea prezenței, voturilor sau punc
 
 [Deschide prototipul în Figma](https://www.figma.com/design/0F6ovr7llBeEsInwnI1RzZ/Untitled?m=auto&t=8akGV6xZpyNrWjak-6)
 
+## Îmbunătățiri și testare
+
+- Verificarea cazurilor limită (decrementarea la valoarea minimă, resetarea listei și salvarea istoricului)
+- Planificarea exportului datelor în format CSV/PDF în versiunile următoare
+
 ## Autor
 
 Marcoci Nicolae

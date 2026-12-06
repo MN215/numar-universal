@@ -22,6 +22,7 @@ Aplicație desktop planificată pentru numărarea prezenței, voturilor sau punc
 
 ## Autor
 
-Marcoci Nicolae - PT-215
+Marcoci Nicolae
+Grupa PT-215
 
 Acest repository conține documentația și prototipul proiectului școlar; nu conține încă aplicația executabilă.
